@@ -1,1 +1,1 @@
-**Taiepa Social Network** - [http://taiepa.pro/](http://taiepa.pro/) - [@taiepa](https://github.com/taiepa) - Taiepa DevTeam
+**Taiepa Social Network** - [http://tsn.taiepa.info/](http://tsn.taiepa.info/) - [@taiepa](https://github.com/taiepa/TSN) - Taiepa DevTeam
